@@ -1,0 +1,319 @@
+/* =========================================================
+   CURSORS
+   ========================================================= */
+
+body {
+    cursor: url("../assets/cursors/arrow.cur"), default;
+}
+
+button,
+a,
+.desktop-icon,
+[role="button"] {
+    cursor: url("../assets/cursors/pointer.cur"), pointer;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+    cursor: text;
+}
+
+*{box-sizing:border-box}
+
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+
+body{font-family:Tahoma,"MS Sans Serif",Arial,sans-serif;font-size:13px;background:#008080;color:#000}
+
+button,a,input,textarea{font:inherit}
+
+/* =========================================================
+   DESKTOP
+   ========================================================= */
+
+.desktop{position:relative;width:100vw;height:100vh;background:#008080;overflow:hidden}
+
+/* =========================================================
+   DESKTOP ICONS
+   ========================================================= */
+
+.desktop-icons{position:absolute;left:7px;top:7px;width:94px;display:flex;flex-direction:column;gap:4px;z-index:3}
+
+.desktop-icon{width:90px;padding:4px 2px;border:0;background:transparent;color:#fff;text-shadow:1px 1px #000;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+
+.desktop-icon:hover{background:#000080;outline:1px dotted #fff}
+
+.desktop-icon span{font-size:27px;line-height:30px;text-shadow:none}
+
+.desktop-icon b{font-size:11px;font-weight:normal}
+
+/* =========================================================
+   WELCOME
+   ========================================================= */
+
+.welcome{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;color:#fff;text-shadow:1px 1px #000}
+
+.welcome-title{font-size:31px;font-weight:bold;letter-spacing:3px}
+
+.welcome-sub{font-size:10px;letter-spacing:4px}
+
+.welcome p{margin:8px 0}
+
+.welcome>span{font-size:11px;border:1px dotted #fff;padding:4px 8px}
+
+/* =========================================================
+   WINDOWS
+   ========================================================= */
+
+.window{position:absolute;display:none;width:min(500px,calc(100vw - 125px));background:#c0c0c0;border:2px outset #fff;box-shadow:2px 2px #000;z-index:10}
+
+.window.open{display:block}
+
+.titlebar{height:25px;margin:2px 2px 0;padding:3px 3px 3px 5px;background:#000080;color:#fff;font-weight:bold;display:flex;align-items:center;justify-content:space-between;cursor:grab}
+
+.titlebar>div{display:flex;gap:2px}
+
+.min,.close{width:20px;height:19px;padding:0;line-height:14px;border:2px outset #fff;background:#c0c0c0;font-weight:bold;cursor:pointer}
+
+.window-body{padding:14px;max-height:calc(100vh - 90px);overflow:auto}
+
+.window-body h2{font-size:18px;margin:0 0 12px}
+
+.window-body p{line-height:1.4}
+
+.profile{display:flex;gap:13px;align-items:center}
+
+.oc-placeholder{width:110px;height:110px;flex:none;background:#eee;border:2px inset #c0c0c0;overflow:hidden}
+
+.oc-placeholder img{width:100%;height:100%;object-fit:cover}
+
+.placeholder-text{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#666;text-align:center}
+
+.placeholder-text span{font-size:45px}
+
+.placeholder-text b{font-size:11px}
+
+.placeholder-text small{font-size:9px;margin-top:4px}
+
+.eyebrow{font-size:9px;color:#000080;font-weight:bold;letter-spacing:1px}
+
+.profile h1{font-size:25px;margin:2px 0}
+
+.role{font-weight:bold;margin:3px 0 8px}
+
+.quote{background:#fff;border:2px inset #c0c0c0;padding:8px;text-align:center;color:#000080;font-weight:bold}
+
+hr{border:0;border-top:1px solid #808080;border-bottom:1px solid #fff;margin:12px 0}
+
+.facts{display:grid;grid-template-columns:110px 1fr;gap:7px}
+
+.facts dt{font-weight:bold}
+
+.facts dd{margin:0}
+
+.friend,.item,.drive{display:flex;align-items:center;gap:9px;background:#fff;border:2px inset #c0c0c0;padding:8px;margin-bottom:6px}
+
+.friend>span{font-size:27px}
+
+.friend-info{flex:1}
+
+.friend-info small,.item small,.drive small{display:block;color:#555;margin-top:3px}
+
+.fav-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+
+.fav-grid div{background:#fff;border:2px inset #c0c0c0;padding:10px;text-align:center;font-size:25px}
+
+.fav-grid b{display:block;font-size:11px;margin-top:4px}
+
+textarea{width:100%;height:210px;resize:none;background:#fff;border:2px inset #c0c0c0;padding:8px;font-family:"Courier New",monospace}
+
+.button{display:block;width:100%;color:#000;text-decoration:none;background:#c0c0c0;border:2px outset #fff;padding:5px 10px;margin:5px 0;text-align:left;cursor:pointer}
+
+.button:active,.start:active,.min:active,.close:active{border-style:inset}
+
+.center{text-align:center}
+
+.trash{font-size:60px}
+
+.small{font-size:10px;color:#555}
+
+/* =========================================================
+   INTERNET EXPLORER
+   ========================================================= */
+
+.browser{padding:5px}
+
+.browser-toolbar{display:flex;gap:4px;margin-bottom:5px}
+
+.browser-toolbar button{width:30px;height:25px;border:2px outset #fff;background:#c0c0c0;cursor:pointer}
+
+.address{display:flex;gap:4px;flex:1}
+
+.address input{min-width:0;flex:1;border:2px inset #c0c0c0;padding:3px;background:#fff}
+
+.address button{width:40px}
+
+.browser-bookmarks{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:5px}
+
+.browser-bookmarks button{border:1px outset #fff;background:#c0c0c0;padding:2px 7px;font-size:11px;cursor:pointer}
+
+.browser-view{height:365px;background:#fff;border:2px inset #c0c0c0;overflow:auto}
+
+.browser-page{padding:18px}
+
+.browser-page h1{margin-top:0;color:#000080}
+
+.browser-page .fake-page{border:2px inset #c0c0c0;padding:12px;background:#eee}
+
+.browser-external{padding:15px;background:#fff3cd;border:1px solid #999;margin-bottom:10px}
+
+/* =========================================================
+   MUSIC PLAYER
+   ========================================================= */
+
+.music-list{margin-top:10px}
+
+.track{display:flex;gap:8px;align-items:center;background:#fff;border:2px inset #c0c0c0;padding:7px;margin-bottom:5px;cursor:pointer}
+
+.track.active{background:#d9e8ff}
+
+.track .num{width:20px;text-align:center}
+
+.track-info{flex:1}
+
+.track-info small{display:block;color:#555}
+
+.music-controls{display:flex;gap:4px;align-items:center}
+
+.music-controls button{width:34px;height:27px;border:2px outset #fff;background:#c0c0c0}
+
+.music-controls .wide{width:auto;padding:2px 9px}
+
+.music-current{background:#fff;border:2px inset #c0c0c0;padding:9px;margin-bottom:8px}
+
+.music-current b{display:block}
+
+.seek{width:100%;margin:6px 0}
+
+.volume{width:100px}
+
+/* =========================================================
+   TASKBAR
+   ========================================================= */
+
+.taskbar{position:absolute;left:0;right:0;bottom:0;height:39px;background:#c0c0c0;border-top:2px solid #fff;padding:3px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px;align-items:center;z-index:500}
+
+.start{height:31px;min-width:82px;padding:2px 9px;background:#c0c0c0;border:2px outset #fff;cursor:pointer;white-space:nowrap}
+
+.task{height:29px;line-height:25px;margin:0;padding:0 10px;min-width:0;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;border:2px inset #c0c0c0;background:#d0d0d0;font-weight:bold}
+
+.clock{height:29px;min-width:70px;padding:5px 8px;text-align:center;border:2px inset #c0c0c0;margin:0;white-space:nowrap}
+
+/* =========================================================
+   START MENU
+   ========================================================= */
+
+.start-menu{position:absolute;left:3px;bottom:40px;width:285px;background:#c0c0c0;border:2px outset #fff;box-shadow:2px 2px #000;z-index:600;display:flex}
+
+.start-brand{width:52px;background:#000080;color:#fff;padding:8px 4px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:20px}
+
+.start-list{flex:1;padding:5px}
+
+.start-list button,.start-list a{display:block;width:100%;padding:7px;border:0;background:transparent;text-align:left;text-decoration:none;color:#000;cursor:pointer}
+
+.start-list button:hover,.start-list a:hover{background:#000080;color:#fff}
+
+.start-list hr{margin:4px 0}
+
+.ie-note{font-size:10px;color:#555;margin:4px}
+
+.status-line{font-family:"Courier New",monospace;background:#000;color:#0f0;padding:8px}
+
+.portfolio-frame{width:100%;height:300px;border:0}
+
+.fallback{padding:14px}
+
+.fallback a{display:inline-block;margin-top:8px}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media(max-width:600px){.desktop-icons{width:70px}
+
+.desktop-icon{width:67px}
+
+.desktop-icon span{font-size:24px}
+
+.desktop-icon b{font-size:10px}
+
+.window{width:calc(100vw - 90px)}
+
+.welcome{left:57%;width:calc(100vw - 110px)}
+
+.welcome-title{font-size:20px}
+
+.start{min-width:70px;padding-left:5px;padding-right:5px}
+
+.clock{min-width:58px;padding-left:4px;padding-right:4px}
+
+.browser-view{height:270px}
+
+}
+
+@media(max-width:390px){.window{width:calc(100vw - 20px);left:10px!important}
+
+.welcome{display:none}
+
+}
+
+.portfolio-wrap{height:100%;min-height:365px;background:#fff}
+
+.portfolio-frame{display:block;width:100%;height:calc(100% - 67px);min-height:295px;border:0}
+
+.browser-external{display:flex;align-items:center;gap:8px;padding:7px;background:#fff3cd;border-top:1px solid #999;font-size:10px}
+
+.browser-external span{flex:1}
+
+.browser-external .button{width:auto;margin:0;padding:3px 7px}
+
+.browser-page{padding:18px;min-height:100%}
+
+.start-menu[hidden]{display:none!important}
+
+.browser-home{padding:24px;text-align:center}
+
+.browser-loading{padding:8px;background:#eee;border-bottom:1px solid #999;font-size:11px}
+
+.generic-frame{height:280px!important}
+
+.browser-external{display:flex;align-items:center;gap:8px;padding:7px;background:#fff3cd;border-top:1px solid #999;font-size:10px}
+
+.browser-external span{flex:1}
+
+.browser-external .button{width:auto;margin:0;padding:3px 7px}
+
+.portfolio-wrap{height:100%;min-height:365px;background:#fff}
+
+.portfolio-frame{display:block;width:100%;height:calc(100% - 67px);min-height:295px;border:0}
+
+/* Unified Lesano 95 system layer */
+.system-button{font-weight:bold}
+
+/* =========================================================
+   EASTER EGGS / BSOD
+   ========================================================= */
+
+.bsod{position:fixed;inset:0;background:#000080;color:#fff;z-index:10000;font-family:"Courier New",monospace;display:flex;align-items:center;justify-content:center;padding:30px;cursor:default}
+
+.bsod-inner{max-width:720px;width:100%;font-size:16px;line-height:1.5}
+
+.bsod .sad{font-size:54px;margin-bottom:12px}
+
+.bsod h1{font-size:20px;background:#c0c0c0;color:#000080;display:inline-block;padding:2px 8px}
+
+.bsod .code{margin:24px 0}
+
+.bsod button{background:#c0c0c0;color:#000;border:2px outset #fff;padding:4px 14px;cursor:pointer}
+
+#egg-window .titlebar{margin:2px 2px 0}
